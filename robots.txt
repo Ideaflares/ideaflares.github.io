@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /help/en-us/
+
+Sitemap: https://ideaflares.github.io/sitemap-index.xml
